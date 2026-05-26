@@ -1,0 +1,19 @@
+{
+  "name": "@orionarm/syft-cli-linux-x64",
+  "version": "0.0.9",
+  "description": "Linux x64 binary for syft CLI",
+  "homepage": "https://syft.ai",
+  "license": "UNLICENSED",
+  "os": [
+    "linux"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "files": [
+    "bin/syft"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

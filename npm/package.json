@@ -1,0 +1,30 @@
+{
+  "name": "@orionarm/syft-cli",
+  "version": "0.0.9",
+  "description": "Syft CLI distributed via npm",
+  "homepage": "https://syft.ai",
+  "license": "UNLICENSED",
+  "bin": {
+    "syft": "bin/syft.js"
+  },
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "workspaces": [
+    "packages/*"
+  ],
+  "optionalDependencies": {
+    "@orionarm/syft-cli-darwin-arm64": "0.0.9",
+    "@orionarm/syft-cli-darwin-x64": "0.0.9",
+    "@orionarm/syft-cli-linux-arm64": "0.0.9",
+    "@orionarm/syft-cli-linux-x64": "0.0.9",
+    "@orionarm/syft-cli-win32-x64": "0.0.9"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

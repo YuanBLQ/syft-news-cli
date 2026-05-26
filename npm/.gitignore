@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.tgz
+packages/*/bin/syft
+packages/*/bin/syft.exe

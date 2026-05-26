@@ -1,0 +1,19 @@
+{
+  "name": "@orionarm/syft-cli-win32-x64",
+  "version": "0.0.9",
+  "description": "Windows x64 binary for syft CLI",
+  "homepage": "https://syft.ai",
+  "license": "UNLICENSED",
+  "os": [
+    "win32"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "files": [
+    "bin/syft.exe"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
